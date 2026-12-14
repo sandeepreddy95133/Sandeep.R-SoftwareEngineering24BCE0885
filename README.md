@@ -17,5 +17,5 @@ Blood Donor Network is a web and mobile application that connects hospitals and 
 ## Repository Structure
 - docs/ – Experiment reports, UML models, WBS, ERD, DFD, and test artifacts (Exp 1–10)
 - src/ – Application source code
-- 	ests/ – JUnit, Selenium, and JMeter test suites
+- 	tests/ – JUnit, Selenium, and JMeter test suites
 - .github/workflows/ – CI pipeline configurations
