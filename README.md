@@ -2,6 +2,8 @@
 
 **Course:** BCSE301P Software Engineering Lab  
 **Faculty:** Prof. Anil Kumar K, SCOPE, VIT Vellore  
+**Student:** Sandeep.R (24BCE0885)  
+**Selected Process Model:** Feature-Driven Development (FDD)
 
 ## Project Summary
 Blood Donor Network is a web and mobile application that connects hospitals and blood banks with nearby eligible blood donors during emergencies using automated blood-group matching and SMS alerts.
@@ -10,12 +12,13 @@ Blood Donor Network is a web and mobile application that connects hospitals and 
 | Role | Name | Reg. No. |
 | :--- | :--- | :--- |
 | Product Owner | Sandeep.R | 24BCE0885 |
-| Architect | Sandeep.R | 24BCE0885 |
+| Chief Architect | Sandeep.R | 24BCE0885 |
 | Quality Lead | Sandeep.R | 24BCE0885 |
-| Scrum Master / Repo Owner | Sandeep.R | 24BCE0885 |
+| Build & Repo Owner | Sandeep.R | 24BCE0885 |
 
 ## Repository Structure
-- docs/ – Experiment reports, UML models, WBS, ERD, DFD, and test artifacts (Exp 1–10)
-- src/ – Application source code
-- 	tests/ – JUnit, Selenium, and JMeter test suites
-- .github/workflows/ – CI pipeline configurations
+- `docs/` – Experiment reports, process model matrix, sample datasets, backlog, WBS, ERD, DFD, UML diagrams, and test artifacts (Exp 1–10)
+  - `docs/exp01-process-model/` – Experiment 1 report (`exp1-process-model.md`), weighted decision matrix (`exp1-decision-matrix.xlsx`), score comparison chart (`weighted-score-comparison.png`), product backlog (`product-backlog.md`), and sample datasets (`datasets/`)
+- `src/` – Application source code
+- `tests/` – JUnit, Selenium, and JMeter test suites
+- `.github/workflows/` – CI pipeline configurations
