@@ -16,9 +16,13 @@ To understand the main features and requirements of our Blood Donor Network proj
 ## Tools Used
 1. Microsoft Word – Microsoft 365 (for report preparation).
 2. Microsoft Excel – Microsoft 365 (for weighted decision matrix and score calculation).
-3. Modelio – Version 5.x (for UML diagrams and modelling).
-4. Git – Version 2.x (for version control).
-5. GitHub – Web-based platform (for repository management and submission).
+3. Git – Version 2.x (for version control).
+4. GitHub – Web-based platform (for repository management and submission).
+
+## Brief Theory
+A software process model is the plan a team follows to build software. It tells us in what order the work is done, such as requirements, design, coding and testing, and how changes are handled. Waterfall and the V-Model are classical models, where each phase is finished before the next one starts. Incremental, Prototyping and Spiral are evolutionary models, where the software is built and improved in several rounds. Scrum is an agile model, where the team works in short sprints and delivers a working part of the software at the end of each one.
+
+No model is best for every project. The right choice depends on how clear the requirements are, how often they may change, how risky the project is, how early users want something working, and how much documentation is needed. To make the choice less of a guess, we use a weighted decision matrix. We give each criterion a weight out of 100, rate every model from 1 to 5 on each criterion, multiply rating by weight, and add them up. The model with the highest weighted score is the most suitable for that project.
 
 ## 1. Project and Team
 | Role | Name (Reg. No.) | What they do |
@@ -44,6 +48,7 @@ At present people mostly look for blood through phone calls and messages, which 
 | 2 | Hospital | Creates urgent blood requests, provides required blood group and location, and tracks responses. |
 | 3 | Blood bank | Manages blood requests and coordinates with hospitals and potential donors. |
 | 4 | SMS service (external system) | Sends request alerts and status notifications to donors. |
+| 5 | Administrator | Manages hospitals, blood banks and user accounts. |
 
 ## 3. Key Factors of the Project
 We looked at six factors that decide which process model fits our project.
@@ -106,11 +111,13 @@ Each model is rated from 1 (poor) to 5 (excellent) for every criterion. Weighted
 6. Waterfall: 2.10
 
 ## 6. Selected Model and Justification
-We selected Scrum with two-week sprints because it got the highest score, 4.15 out of 5. Spiral came second with 3.70.
+We selected Scrum with two-week sprints, which has the highest weighted score of 4.15 out of 5. Our reasons are:
+1. The main value of our project is the emergency matching feature, so we want a working version early. Scrum can give us this by the end of the first or second sprint.
+2. Details such as donor eligibility, search distance and the hospital's approval steps will change once real users see the system. Sprint reviews let us handle such changes easily.
+3. The team has only four students and the roles are already fixed, so Scrum is light enough for us to follow without much extra paperwork.
+4. Donors, hospitals and blood banks can give feedback, and Scrum makes use of it at the end of every sprint.
 
-The main value of our project is the emergency matching feature, so we want a working version as early as possible. Scrum can give us this by the end of the first or second sprint. Also, many details such as donor eligibility, search distance and the hospital's approval steps will change once real users see the system, and sprint reviews let us handle such changes easily. The team is small and the roles are already fixed, so Scrum is easy for us to follow.
-
-Scrum scored only 3 for risk control and 3 for documentation. Spiral is best for risk (5), but it is too heavy for a team of four students. So we will stay with Scrum and add a short risk review at every sprint planning, taken from the Spiral idea. We will also update the diagrams at the end of every sprint to keep the documentation in order.
+Scrum scored only 3 for risk control and 3 for documentation. Spiral is best for risk (5), but it is too heavy for four students, so we will stay with Scrum and add a short risk review in every sprint, taken from the Spiral idea.
 
 ## 7. How We Will Tailor Scrum
 | Aspect | What we will do |
@@ -134,5 +141,8 @@ Scrum scored only 3 for risk control and 3 for documentation. Spiral is best for
 | Dependence on the SMS service | Use a mock SMS service for testing and keep in-app notification as a backup |
 | Unequal work in a small team | Roles rotate and the board shows who owns which task |
 
-## 9. Conclusion
+## 9. Result
+We analysed the Blood Donor Network project on six factors and compared six process models (Waterfall, V-Model, Incremental, Prototyping, Spiral and Scrum) using a weighted decision matrix. Scrum scored highest with 4.15 out of 5, ahead of Spiral with 3.70, so we selected Scrum with two-week sprints, a risk review in every sprint planning, and diagrams updated after each sprint.
+
+## 10. Conclusion
 Through this experiment, we studied the core requirements and real-world constraints of our Blood Donor Network project to pick the right software development model. After comparing six models—Waterfall, V-Model, Incremental, Prototyping, Spiral, and Scrum—against key factors like early delivery, risk handling, flexibility, and team fit, Scrum came out on top with a weighted score of 4.15 out of 5, beating the Spiral model at 3.70. Working in short two-week sprints fits our project well because it lets us build a working emergency matching feature quickly, while still allowing us to adjust donor eligibility rules and search distances based on real user feedback. Since it is lightweight, it also works nicely for our small team without adding unnecessary management work. To make up for Scrum's weaker areas in risk control and documentation, we adapted it by adding a quick 30-minute risk check during each sprint planning session to protect donor data, and made updating our UML diagrams a strict part of our Definition of Done. Overall, this tailored Scrum setup gives us a practical way to deliver a reliable emergency blood-matching app on time while keeping our project records organized.
