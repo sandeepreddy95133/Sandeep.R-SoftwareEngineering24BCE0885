@@ -1,0 +1,13 @@
+donor_id,blood_group,city,pincode,last_donation_date,age_eligible,weight_kg,is_available,preferred_radius_km
+DNR-1001,O+,Vellore,632014,2026-07-10,Yes,64,Yes,10
+DNR-1002,O-,Vellore,632004,2026-06-18,Yes,58,Yes,15
+DNR-1003,A+,Vellore,632001,2026-11-05,Yes,70,Yes,10
+DNR-1004,B+,Vellore,632006,2026-05-22,Yes,61,Yes,12
+DNR-1005,AB+,Katpadi,632007,2026-08-01,Yes,66,Yes,10
+DNR-1006,A-,Ranipet,632404,2026-04-12,Yes,55,Yes,20
+DNR-1007,B-,Vellore,632011,2026-10-20,Yes,59,No,10
+DNR-1008,O+,Katpadi,632014,2026-03-15,Yes,72,Yes,15
+DNR-1009,AB-,Vellore,632002,2026-07-28,Yes,53,Yes,10
+DNR-1010,O-,Arcot,632503,2026-08-19,Yes,62,Yes,25
+DNR-1011,A+,Gudiyatham,632602,2026-06-02,Yes,68,Yes,20
+DNR-1012,B+,Vellore,632004,2026-08-29,Yes,57,Yes,10

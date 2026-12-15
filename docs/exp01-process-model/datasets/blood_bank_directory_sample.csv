@@ -1,0 +1,9 @@
+blood_bank_id,name,district,state,pincode,category,helpline,supports_component_separation,available_groups
+BB-TN-001,CMC Blood Bank Vellore,Vellore,Tamil Nadu,632004,Private / Charitable,0416-2282000,Yes,"O+,O-,A+,A-,B+,B-,AB+,AB-"
+BB-TN-002,Government Vellore Medical College Blood Bank,Vellore,Tamil Nadu,632011,Government,0416-2260900,Yes,"O+,A+,B+,AB+,O-"
+BB-TN-003,Sri Narayani Hospital Blood Bank,Vellore,Tamil Nadu,632055,Charitable,0416-2206300,Yes,"O+,A+,B+,B-,AB+"
+BB-TN-004,Apollo KH Hospital Blood Centre,Ranipet,Tamil Nadu,632404,Private,04172-269100,Yes,"O+,O-,A+,B+,AB+"
+BB-TN-005,Government Head Quarters Hospital Blood Bank,Tirupattur,Tamil Nadu,635601,Government,04179-220044,No,"O+,A+,B+,AB+"
+BB-TN-006,Rajiv Gandhi Government General Hospital Blood Bank,Chennai,Tamil Nadu,600003,Government,044-25305000,Yes,"O+,O-,A+,A-,B+,B-,AB+,AB-"
+BB-TN-007,Rotary Central TTK VHS Blood Bank,Chennai,Tamil Nadu,600113,Charitable,044-22542030,Yes,"O+,O-,A+,A-,B+,AB+"
+BB-TN-008,Kanchipuram District Headquarters Blood Bank,Kanchipuram,Tamil Nadu,631501,Government,044-27222244,No,"O+,A+,B+,AB+"
