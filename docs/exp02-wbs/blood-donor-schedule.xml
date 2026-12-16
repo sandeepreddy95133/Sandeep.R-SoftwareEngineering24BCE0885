@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+  <Name>Blood Donor Network - FDD Schedule</Name>
+  <Author>Sandeep.R (24BCE0885)</Author>
+  <StartDate>2026-12-16T09:00:00</StartDate>
+  <Tasks>
+    <Task>
+      <UID>1</UID><ID>1</ID>
+      <Name>1.1 Donor registration &amp; validation</Name>
+      <WBS>1.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-20T13:48:00</Start>
+      <Finish>2026-12-23T18:36:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>2</UID><ID>2</ID>
+      <Name>1.2 Availability &amp; 90-day eligibility</Name>
+      <WBS>1.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-23T18:36:00</Start>
+      <Finish>2026-12-25T23:24:00</Finish>
+      <Duration>PT18H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>1</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>3</UID><ID>3</ID>
+      <Name>1.3 Preferred travel radius config</Name>
+      <WBS>1.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-23T18:36:00</Start>
+      <Finish>2026-12-25T18:36:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Critical>0</Critical>
+      <PredecessorLink><PredecessorUID>1</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>4</UID><ID>4</ID>
+      <Name>2.1 Urgent blood request submission</Name>
+      <WBS>2.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-20T13:48:00</Start>
+      <Finish>2026-12-23T21:00:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>0</Critical>
+      <PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>5</UID><ID>5</ID>
+      <Name>2.2 Blood bank dashboard &amp; filters</Name>
+      <WBS>2.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-23T21:00:00</Start>
+      <Finish>2026-12-27T01:48:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>0</Critical>
+      <PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>6</UID><ID>6</ID>
+      <Name>3.1 ABO/Rh &amp; eligibility matching engine</Name>
+      <WBS>3.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-25T23:24:00</Start>
+      <Finish>2026-12-31T04:12:00</Finish>
+      <Duration>PT42H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>2</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>7</UID><ID>7</ID>
+      <Name>3.2 Dynamic radius expansion engine</Name>
+      <WBS>3.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-31T04:12:00</Start>
+      <Finish>2027-01-04T09:00:00</Finish>
+      <Duration>PT34H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>3</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>8</UID><ID>8</ID>
+      <Name>4.1 SMS gateway &amp; one-tap response</Name>
+      <WBS>4.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-04T09:00:00</Start>
+      <Finish>2027-01-10T01:48:00</Finish>
+      <Duration>PT46H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>9</UID><ID>9</ID>
+      <Name>4.2 Acceptance &amp; donation completion</Name>
+      <WBS>4.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-10T01:48:00</Start>
+      <Finish>2027-01-13T09:00:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>10</UID><ID>10</ID>
+      <Name>5.1 Hospital &amp; blood bank approval</Name>
+      <WBS>5.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-20T13:48:00</Start>
+      <Finish>2026-12-23T18:36:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>0</Critical>
+      <PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>11</UID><ID>11</ID>
+      <Name>5.2 Donor phone masking &amp; privacy</Name>
+      <WBS>5.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-10T01:48:00</Start>
+      <Finish>2027-01-14T01:48:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Critical>0</Critical>
+      <PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>10</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>12</UID><ID>12</ID>
+      <Name>5.3 Audit logs &amp; CSV summary export</Name>
+      <WBS>5.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-13T09:00:00</Start>
+      <Finish>2027-01-15T13:48:00</Finish>
+      <Duration>PT18H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>9</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>13</UID><ID>13</ID>
+      <Name>6.1 FDD domain model, WBS &amp; UML baseline</Name>
+      <WBS>6.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2026-12-16T09:00:00</Start>
+      <Finish>2026-12-20T13:48:00</Finish>
+      <Duration>PT34H0M0S</Duration>
+      <Critical>1</Critical>
+    </Task>
+    <Task>
+      <UID>14</UID><ID>14</ID>
+      <Name>6.2 Unit, acceptance &amp; Selenium UI tests</Name>
+      <WBS>6.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-15T13:48:00</Start>
+      <Finish>2027-01-20T18:36:00</Finish>
+      <Duration>PT42H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>5</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>9</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>11</PredecessorUID><Type>1</Type></PredecessorLink>
+      <PredecessorLink><PredecessorUID>12</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>15</UID><ID>15</ID>
+      <Name>6.3 FDD cycle reviews &amp; deployment</Name>
+      <WBS>6.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Start>2027-01-20T18:36:00</Start>
+      <Finish>2027-01-23T23:24:00</Finish>
+      <Duration>PT26H0M0S</Duration>
+      <Critical>1</Critical>
+      <PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+  </Tasks>
+</Project>

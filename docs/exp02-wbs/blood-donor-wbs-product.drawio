@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net" modified="2026-12-16T14:35:00.000Z" agent="draw.io" version="24.7.0">
+  <diagram id="wbs-product" name="Product-Based WBS">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="root" value="Blood Donor Network&lt;br&gt;&lt;b&gt;0 Whole System (100%)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F4E79;fontColor=#ffffff;strokeColor=#163859;fontSize=13;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="340" width="190" height="70" as="geometry"/></mxCell>
+        <mxCell id="b0" value="1 Donor Management" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FA;strokeColor=#1F4E79;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="87" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w0_0" value="1.1 Donor registration &amp; validation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="30" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_0_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F4E79;" edge="1" parent="1" source="b0" target="w0_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w0_1" value="1.2 Availability &amp; 90-day eligibility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="78" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_0_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F4E79;" edge="1" parent="1" source="b0" target="w0_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w0_2" value="1.3 Travel radius configuration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F4E79;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="126" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_0_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#1F4E79;" edge="1" parent="1" source="b0" target="w0_2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="b1" value="2 Urgent Blood Requests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#2E7D32;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="241" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w1_0" value="2.1 Urgent request submission" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="208" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_1_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2E7D32;" edge="1" parent="1" source="b1" target="w1_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w1_1" value="2.2 Blood bank dashboard &amp; filters" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="256" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_1_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2E7D32;" edge="1" parent="1" source="b1" target="w1_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="b2" value="3 Matching &amp; Eligibility" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#B26A00;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="371" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w2_0" value="3.1 ABO/Rh &amp; eligibility engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B26A00;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="338" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_2_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B26A00;" edge="1" parent="1" source="b2" target="w2_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w2_1" value="3.2 Dynamic radius expansion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B26A00;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="386" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_2_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B26A00;" edge="1" parent="1" source="b2" target="w2_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="b3" value="4 SMS Alerts &amp; Workflow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E8FA;strokeColor=#6A1B9A;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="501" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w3_0" value="4.1 SMS alert &amp; one-tap response" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="468" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_3_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6A1B9A;" edge="1" parent="1" source="b3" target="w3_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w3_1" value="4.2 Acceptance &amp; donation completion" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6A1B9A;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="516" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_3_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6A1B9A;" edge="1" parent="1" source="b3" target="w3_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="b4" value="5 Admin, Privacy &amp; Audit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCEAEA;strokeColor=#B71C1C;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="655" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w4_0" value="5.1 Hospital &amp; blood bank approval" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B71C1C;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="598" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_4_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B71C1C;" edge="1" parent="1" source="b4" target="w4_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w4_1" value="5.2 Phone masking &amp; privacy control" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B71C1C;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="646" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_4_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B71C1C;" edge="1" parent="1" source="b4" target="w4_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w4_2" value="5.3 Audit logs &amp; CSV export" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#B71C1C;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="694" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_4_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#B71C1C;" edge="1" parent="1" source="b4" target="w4_2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="b5" value="6 Project Mgmt &amp; QA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF1F5;strokeColor=#37474F;fontStyle=1;fontSize=12;" vertex="1" parent="1"><mxGeometry x="300" y="833" width="210" height="46" as="geometry"/></mxCell>
+        <mxCell id="e_root_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#555555;" edge="1" parent="1" source="root" target="b5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w5_0" value="6.1 FDD domain model &amp; UML docs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="776" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_5_0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#37474F;" edge="1" parent="1" source="b5" target="w5_0"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w5_1" value="6.2 Unit, integration &amp; UI tests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="824" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_5_1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#37474F;" edge="1" parent="1" source="b5" target="w5_1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="w5_2" value="6.3 Cycle reviews &amp; deployment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;fontSize=11;" vertex="1" parent="1"><mxGeometry x="590" y="872" width="260" height="36" as="geometry"/></mxCell>
+        <mxCell id="e_5_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#37474F;" edge="1" parent="1" source="b5" target="w5_2"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
