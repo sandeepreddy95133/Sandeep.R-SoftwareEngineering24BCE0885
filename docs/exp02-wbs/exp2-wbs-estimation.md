@@ -44,6 +44,8 @@ Once work packages are defined, teams estimate project size and schedule at two 
 4. Applied Basic COCOMO (organic mode) for an estimated `5.5 KLOC` system size and computed PERT $T_e$, $\sigma$, hours, and CPM forward/backward pass values in `exp2-estimation.xlsx`.
 5. *Tooling deviation:* Because ProjectLibre desktop was not installed in this workstation environment, we generated a standard ProjectLibre-importable MSPDI schedule (`blood-donor-schedule.xml`), computed exact CPM/leveling dates in Python, and exported the Gantt chart (`blood-donor-gantt.pdf` and `gantt-chart.png`), network diagram, and resource histogram with baseline and milestone markers.
 
+![Experiment 2 WBS, Estimation & Scheduling Flowchart](exp2-workflow-flowchart.png)
+
 ---
 
 ## 1. Deliverables Mapped from Experiment 1
@@ -103,6 +105,8 @@ Blood Donor Network is a small-team, familiar web/mobile application estimated a
 
 *(Note: COCOMO reflects a full production-grade build over ~6.9 months; for our scoped semester prototype using synthetic datasets and a mock SMS gateway, our PERT schedule below completes all 15 work packages in 38.6 working days across 4 FDD cycles.)*
 
+![Basic COCOMO Estimation Sheet](cocomo-sheet.png)
+
 ---
 
 ## 5. Three-Point (PERT) Estimation, Schedule & Critical Path
@@ -130,6 +134,8 @@ Using $T_e = (O + 4M + P)/6$ (rounded to 0.1 days), $\sigma = (P - O)/6$, and an
 - **Critical Path:** `6.1 -> 1.1 -> 1.2 -> 3.1 -> 3.2 -> 4.1 -> 4.2 -> 5.3 -> 6.2 -> 6.3`
 - **Minimum Project Duration:** **38.6 working days** (~7.7 weeks across 4 FDD cycles, with Cycle Milestones at Day `0.0`, `9.6`, `19.0`, `30.2`, and `38.6`).
 - **Resource Leveling:** Without leveling, Days 5–9 hit 3 concurrent tasks (`1.2`, `1.3`, `2.1`, `5.1` overlapping). Shifting non-critical tasks `1.3` (slack `5.4d` -> Day `9.6`), `5.1` (slack `18.8d` -> Day `15.0`), and `2.2` (slack `19.5d` -> Day `19.0`) eliminates all peaks above 2 concurrent tracks without delaying the 38.6-day finish.
+
+![PERT & CPM Schedule Sheet](pert-schedule-sheet.png)
 
 ![Gantt Chart and Critical Path](gantt-chart.png)
 
@@ -203,6 +209,6 @@ The critical path is the longest chain of dependent tasks from start to finish w
 - **Experiment 2 Folder:** `docs/exp02-wbs/`
 - **Report File:** `docs/exp02-wbs/exp2-wbs-estimation.md`
 - **WBS Source & Dictionary:** `docs/exp02-wbs/blood-donor-wbs-product.drawio`, `docs/exp02-wbs/exp2-wbs-dictionary.md`
-- **Estimation Workbook:** `docs/exp02-wbs/exp2-estimation.xlsx`
+- **Estimation & Charts:** `docs/exp02-wbs/exp2-estimation.xlsx`, `docs/exp02-wbs/exp2-workflow-flowchart.png`, `docs/exp02-wbs/cocomo-sheet.png`, `docs/exp02-wbs/pert-schedule-sheet.png`
 - **Schedule & Gantt PDF:** `docs/exp02-wbs/blood-donor-schedule.xml`, `docs/exp02-wbs/blood-donor-gantt.pdf`
 - **Release Tag:** `exp2-final`
