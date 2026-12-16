@@ -188,6 +188,65 @@ Evaluating candidate process models through a weighted decision matrix gave a cl
 
 ---
 
+## Viva Questions and Answers
+
+**1. Why is the waterfall model a poor fit for most web applications today?**  
+Web applications rarely start with all requirements completely frozen. Users expect to see working screens early, test flows, and request changes to UI or business rules after trying the system. Because Waterfall executes each phase once in strict sequence and delivers working software only at the end, late changes become slow and costly to fix.
+
+**2. How does the V-Model link each development phase to a test level?**  
+The V-Model bends the linear Waterfall sequence into a "V" so every design stage on the left side pairs directly with a matching test stage on the right side:
+- Requirements analysis → Acceptance testing
+- System / High-level design → System testing
+- Architecture / Low-level design → Integration testing
+- Module / Unit design → Unit testing
+
+Planning test cases alongside each design phase gives clear verification and traceability.
+
+**3. What is the difference between incremental and iterative development?**  
+In **incremental development**, the software is divided into planned parts and delivered piece by piece, where each release adds new working functionality (for example, donor registration first, then matching). In **iterative development**, an early working version is built and refined across repeated passes based on feedback until it meets user needs. Most agile processes combine both.
+
+**4. Why is risk analysis central to the spiral model?**  
+The spiral model targets large or high-uncertainty projects where a hidden flaw—such as a data leak, wrong algorithm, or unclear requirement—could derail the whole system. Each cycle of the spiral forces the team to identify the biggest technical or operational risks first and resolve them (via prototypes or checks) before committing full engineering effort.
+
+**5. When should a prototype be thrown away rather than evolved?**  
+A prototype should be thrown away when it was built quickly just to explore unclear screens or workflows using shortcuts, hardcoded data, or weak structure. Turning throwaway code into the final product creates fragile architecture and maintenance problems, so it is safer to rebuild properly once requirements are settled.
+
+**6. Name the three Scrum roles, the five events and the three artefacts.**  
+- **Three roles:** Product Owner, Scrum Master, and Developers (Development Team).
+- **Five events:** Sprint, Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective.
+- **Three artefacts:** Product Backlog, Sprint Backlog, and Increment.
+
+**7. Which XP practices support quality, and how?**  
+- **Test-Driven Development (TDD):** Writing unit tests before implementation catches bugs early and prevents regressions.
+- **Pair Programming:** Continuous peer review during coding reduces logic mistakes.
+- **Continuous Integration (CI):** Frequent merges with automated builds detect integration breaks immediately.
+- **Refactoring & Simple Design:** Keeps code clean and easy to modify as rules change.
+- **Coding Standards & Collective Ownership:** Maintains uniform style and avoids single-person bottlenecks.
+
+**8. Can a team combine two process models? Give an example.**  
+Yes. Industry and student teams routinely combine models to balance strengths and weaknesses. In our Blood Donor Network project, we use **Feature-Driven Development (FDD)** for structured domain modeling and two-week feature cycles, combined with a **Spiral-style 20-minute risk review** before each cycle to verify donor privacy and matching safety. Another common combination is **Scrum** with an upfront **Prototyping** sprint to agree on UI screens first.
+
+---
+
+## References
+1. Roger S. Pressman and Bruce R. Maxim, *Software Engineering: A Practitioner's Approach*, 9th Edition, McGraw-Hill Education (Process Models and Feature-Driven Development).
+2. Ian Sommerville, *Software Engineering*, 10th Edition, Pearson Education (Software Process Models and Risk Management).
+3. Stephen R. Palmer and John M. Felsing, *A Practical Guide to Feature-Driven Development*, Prentice Hall, 2002.
+4. Prof. Anil Kumar K, *BCSE301P Software Engineering Lab – Experiment 1 Manual: Analysis and Identification of Suitable Process Models*, SCOPE, VIT Vellore, December 2026.
+5. Open Government Data (OGD) Platform India / e-RaktKosh Blood Bank Directory Schema, Ministry of Health and Family Welfare, Government of India.
+6. National Blood Transfusion Council (NBTC) & World Health Organization (WHO), *Guidelines for Blood Donor Selection and Eligibility Criteria*.
+7. Git Documentation (https://git-scm.com/doc) and GitHub Docs – Projects & Pull Requests (https://docs.github.com).
+
+---
+
+## AI-Use Declaration
+- **Usage Scope:** An AI assistant was consulted for reviewing software process model theory, checking formatting consistency against the lab manual, and drafting initial sample dataset field ideas.
+- **Prompts & Areas Reviewed:** Asked how Feature-Driven Development (FDD) maps to a 4-role student lab workflow across Experiments 2–10 and how to structure synthetic donor/request CSV schemas without personal data.
+- **What Was Accepted:** Adopted the 5-step FDD cycle mapping (*Develop an Overall Model* through *Build by Feature*) and the synthetic CSV column structure for `blood_bank_directory_sample.csv`, `sample_donors.csv`, and `sample_blood_requests.csv`.
+- **What Was Corrected and Why:** Adjusted the decision-matrix weights (`Early working release = 25`, `Risk control = 25`) and ratings personally to reflect emergency blood-matching priorities; verified every `SUMPRODUCT` and `RANK` formula in `exp1-decision-matrix.xlsx`; tailored all scope rules (90-day donation interval, ABO/Rh compatibility, masked phone numbers) to Blood Donor Network; and wrote the viva answers and final justification in our own words.
+
+---
+
 ## Repository Link and Experiment Tag
 - **GitHub Repository:** https://github.com/sandeepreddy95133/Sandeep.R-SoftwareEngineering24BCE0885
 - **Report File:** `docs/exp01-process-model/exp1-process-model.md`
