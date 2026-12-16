@@ -19,7 +19,7 @@ Blood Donor Network is a web and mobile application that connects hospitals and 
 ## Repository Structure
 - `docs/` – Experiment reports, process model matrix, sample datasets, backlog, WBS, ERD, DFD, UML diagrams, and test artifacts (Exp 1–10)
   - `docs/exp01-process-model/` – Experiment 1 report (`exp1-process-model.md`), weighted decision matrix (`exp1-decision-matrix.xlsx`), score comparison chart (`weighted-score-comparison.png`), product backlog (`product-backlog.md`), and sample datasets (`datasets/`)
-  - `docs/exp02-wbs/` – Experiment 2 report (`exp2-wbs-estimation.md`), WBS `.drawio` & dictionary (`exp2-wbs-dictionary.md`), COCOMO/PERT workbook (`exp2-estimation.xlsx`), schedule XML (`blood-donor-schedule.xml`), Gantt PDF (`blood-donor-gantt.pdf`), flowchart (`exp2-workflow-flowchart.png`), sheet snapshots (`cocomo-sheet.png`, `pert-schedule-sheet.png`), and diagrams (`wbs-product-view.png`, `wbs-four-views.png`, `gantt-chart.png`, `network-critical-path.png`, `resource-histogram.png`)
-- `src/` – Application source code
-- `tests/` – JUnit, Selenium, and JMeter test suites
-- `.github/workflows/` – CI pipeline configurations
+  - `docs/exp02-wbs/` – Experiment 2 report (`exp2-wbs-estimation.md`), WBS & system flowcharts (`.drawio` + PNGs), dictionary (`exp2-wbs-dictionary.md`), COCOMO/PERT workbook (`exp2-estimation.xlsx`), ProjectLibre `.pod` & `.xml` schedules (`blood-donor-schedule.pod`, `blood-donor-schedule.xml`), Gantt PDF (`blood-donor-gantt.pdf`), and ProjectLibre views (`pl-*.png`)
+- `src/` – Application source code (`src/blood_matching.py`: ABO/Rh compatibility, 90-day eligibility, radius matching, and phone masking)
+- `tests/` – Automated unit tests (`tests/test_blood_matching.py`)
+- `.github/workflows/` – GitHub Actions CI pipeline (`ci.yml`)
